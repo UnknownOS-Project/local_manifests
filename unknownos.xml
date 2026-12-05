@@ -12,6 +12,7 @@
   <remove-project name="LineageOS/android_system_core" />
   <remove-project name="LineageOS/android_build_soong" />
   <remove-project name="LineageOS/android_packages_apps_DocumentsUI" />
+  <remove-project name="LineageOS/android_packages_apps_Jelly" />
   <remove-project name="LineageOS/android_packages_apps_Updater" />
 
   <project path="vendor/lineage" name="android_vendor_lineage" remote="unknownos" />
@@ -23,6 +24,7 @@
   <project path="system/core" name="android_system_core" remote="unknownos" groups="pdk" />
   <project path="build/soong" name="android_build_soong" remote="unknownos" groups="pdk,tradefed,sysui-studio" />
   <project path="packages/apps/DocumentsUI" name="android_packages_apps_DocumentsUI" remote="unknownos" groups="pdk-cw-fs,pdk-fs" />
+  <project path="packages/apps/Jelly" name="android_packages_apps_Jelly" remote="unknownos" />
   <project path="packages/apps/Updater" name="android_packages_apps_Updater" remote="unknownos" />
 
   <!-- UnknownOS only -->
