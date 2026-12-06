@@ -15,6 +15,8 @@ repo init -u https://github.com/LineageOS/android.git -b lineage-24.0 --git-lfs
 git clone https://github.com/UnknownOS-Project/local_manifests .repo/local_manifests
 repo sync
 vendor/unknown/fetch-tor.sh
+# U Cam (needs the Android SDK and JDK 21, see the script header)
+vendor/unknown/build-ucam.sh external/unknownos/UCam debug
 ```
 
 ## Build for the emulator

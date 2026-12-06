@@ -41,4 +41,6 @@
 
   <!-- UnknownOS only -->
   <project path="vendor/unknown" name="android_vendor_unknown" remote="unknownos" />
+  <!-- U Cam source (Gradle project, not built by Soong). build-ucam.sh builds the APK. -->
+  <project path="external/unknownos/UCam" name="UCam" remote="unknownos" />
 </manifest>
