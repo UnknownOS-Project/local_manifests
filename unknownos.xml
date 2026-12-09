@@ -22,6 +22,7 @@
   <remove-project name="LineageOS/android_packages_apps_Messaging" />
   <remove-project name="LineageOS/android_packages_apps_Updater" />
   <remove-project name="LineageOS/android_packages_apps_SettingsIntelligence" />
+  <remove-project name="LineageOS/android_packages_inputmethods_LatinIME" />
 
   <project path="vendor/lineage" name="android_vendor_lineage" remote="unknownos" />
   <project path="lineage-sdk" name="android_lineage-sdk" remote="unknownos" />
@@ -40,6 +41,7 @@
   <project path="packages/apps/Messaging" name="android_packages_apps_Messaging" remote="unknownos" groups="pdk-fs" />
   <project path="packages/apps/Updater" name="android_packages_apps_Updater" remote="unknownos" />
   <project path="packages/apps/SettingsIntelligence" name="android_packages_apps_SettingsIntelligence" remote="unknownos" groups="pdk-fs" />
+  <project path="packages/inputmethods/LatinIME" name="android_packages_inputmethods_LatinIME" remote="unknownos" groups="pdk-fs" />
 
   <!-- UnknownOS only -->
   <project path="vendor/unknown" name="android_vendor_unknown" remote="unknownos" />
